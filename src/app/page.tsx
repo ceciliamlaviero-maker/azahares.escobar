@@ -37,16 +37,16 @@ export default function Home() {
     <main className="min-h-screen bg-brand-cream selection:bg-brand-olive selection:text-brand-cream">
       
       {/* Hero Section */}
-      <section className="relative h-[90vh] md:h-screen flex flex-col items-center justify-center text-center px-4 bg-brand-dark-green overflow-hidden">
+      <section className="relative h-screen flex flex-col items-center justify-center text-center px-4 bg-brand-dark-green overflow-hidden">
         {/* Background Image */}
         <div className="absolute inset-0 z-0">
           <img 
             src="/images/WhatsApp Image 2026-01-16 at 11.50.24.jpeg" 
             alt="Azahares de Escobar Background" 
-            className="w-full h-full object-cover"
+            className="w-full h-full object-cover object-center"
           />
           {/* Overlay to ensure text readability */}
-          <div className="absolute inset-0 bg-black/40"></div>
+          <div className="absolute inset-0 bg-black/50"></div>
         </div>
         
         <div className="relative z-10 space-y-6 max-w-5xl">
